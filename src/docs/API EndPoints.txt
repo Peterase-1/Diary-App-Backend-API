@@ -1,0 +1,13 @@
+POST /api/auth/register - Register a new user
+
+POST /api/auth/login - Login user
+
+GET /api/diary - Get all diary entries for logged in user
+
+POST /api/diary - Create a new diary entry
+
+GET /api/diary/:id - Get a single diary entry
+
+PUT /api/diary/:id - Update a diary entry
+
+DELETE /api/diary/:id - Delete a diary entry

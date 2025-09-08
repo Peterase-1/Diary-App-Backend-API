@@ -8,9 +8,9 @@ const userSchema = mongoose.Schema({
 
 
   //For OAuth login
-  Provider:{type:string},
-  ProviderId:{type:string},
-  avatar:{type:string}
+  Provider:{type:String},
+  ProviderId:{type:String},
+  avatar:{type:String}
 },{
   timestamps:true
 });
